@@ -1,0 +1,11 @@
+PUT http://localhost:8080/events/3
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3R1c2VyMkBleGFtcGxlLmNvbSIsImlkIjoxLCJleHAiOjE3NTY5OTQxMjl9.co0w9mDSisyUwetTEOfp7LzdLb_fQQQ2qvfklXVFnds
+
+{
+    "name": "Updated Event Name",
+    "description": "Updated description for the event.",
+    "location": "Updated Location",
+    "dateTime": "2023-10-15T10:00:00Z"
+    
+}
